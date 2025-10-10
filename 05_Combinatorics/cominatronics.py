@@ -25,4 +25,3 @@ if __name__ == "__main__":
     pprint(power_set(['a', 'b']))
     pprint(nicely_sorted(power_set(['a', 'b', 'c'])))
     pprint(nicely_sorted(power_set(['a', 'b', 'c', 'd'])))
-d
